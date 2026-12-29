@@ -4,18 +4,35 @@
 #
 #    pip-compile requirements.dev.in
 #
+attrs==26.1.0
+    # via flake8-bugbear
 autoflake==2.4.0
     # via -r requirements.dev.in
 black==26.5.1
     # via -r requirements.dev.in
 click==8.5.0
-    # via black
+    # via
+    #   black
+    #   tryceratops
 flake8==7.4.1
+    # via
+    #   -r requirements.dev.in
+    #   flake8-bugbear
+    #   flake8-simplify
+flake8-bugbear==26.10.27
+    # via -r requirements.dev.in
+flake8-ruff==0.3.1
+    # via -r requirements.dev.in
+flake8-simplify==0.31.1
     # via -r requirements.dev.in
 isort==9.0.1
     # via -r requirements.dev.in
+markdown-it-py==4.2.0
+    # via rich
 mccabe==0.7.0
     # via flake8
+mdurl==0.1.2
+    # via markdown-it-py
 mypy-extensions==1.1.0
     # via
     #   black
@@ -32,9 +49,15 @@ pyflakes==4.0.0
     # via
     #   autoflake
     #   flake8
+pygments==2.21.0
+    # via rich
 pytokens==0.4.1
     # via black
 pyupgrade==3.21.2
     # via -r requirements.dev.in
+rich==15.0.0
+    # via tryceratops
 tokenize-rt==6.2.0
     # via pyupgrade
+tryceratops==2.4.1
+    # via -r requirements.dev.in

@@ -1,7 +1,7 @@
 # Runtime dependencies
 environ-config
 mcp>=2,<3
-ollama
+openai
 polars
 pydantic
 python-dotenv
